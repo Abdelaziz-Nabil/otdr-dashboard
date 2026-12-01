@@ -1,0 +1,6 @@
+streamlit
+plotly
+pandas
+numpy
+matplotlib
+camelot-py[cv]
